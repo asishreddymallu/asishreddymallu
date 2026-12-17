@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Asish Reddy Mallu - B.Tech CSE, IIT Hyderabad">
+<style>
+.cell{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop 9.0s ease-out infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.55)}4%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}88%{opacity:0}100%{opacity:0}}
+.role{opacity:0;animation:role 12s infinite}
+@keyframes role{0%{opacity:0}2%{opacity:1}23%{opacity:1}25%{opacity:0}100%{opacity:0}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1} .role{animation:none} .r0{opacity:1}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+<linearGradient id="nm" x1="0" x2="1"><stop offset="0" stop-color="#e6edf3"/><stop offset="1" stop-color="#79c0ff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#30363d"/></pattern></defs>
+<rect width="1000" height="270" rx="16" fill="url(#bg)"/><rect width="1000" height="270" rx="16" fill="url(#dots)" opacity=".55"/>
+<rect x=".5" y=".5" width="999" height="269" rx="16" fill="none" stroke="#30363d"/>
+<text x="44" y="64" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#3fb950">~/asishreddymallu <tspan fill="#8b949e">$</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="42" y="122" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#nm)">Asish Reddy Mallu</text>
+<text x="44" y="156" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">B.Tech CSE · IIT Hyderabad · Class of 2029</text>
+<text class="role r0" style="animation-delay:0s" x="44" y="206" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#e6edf3"><tspan fill="#f0883e">&gt;</tspan> building a RISC-V pipeline simulator<tspan class="blink" fill="#58a6ff"> ▌</tspan></text>
+<text class="role r1" style="animation-delay:3s" x="44" y="206" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#e6edf3"><tspan fill="#f0883e">&gt;</tspan> shipping a full-stack academy platform<tspan class="blink" fill="#58a6ff"> ▌</tspan></text>
+<text class="role r2" style="animation-delay:6s" x="44" y="206" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#e6edf3"><tspan fill="#f0883e">&gt;</tspan> training image-restoration models<tspan class="blink" fill="#58a6ff"> ▌</tspan></text>
+<text class="role r3" style="animation-delay:9s" x="44" y="206" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#e6edf3"><tspan fill="#f0883e">&gt;</tspan> grinding Codeforces as Asish_Uchiha<tspan class="blink" fill="#58a6ff"> ▌</tspan></text>
+<text x="548" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">5-stage pipeline · load-use hazard</text>
+<text x="683.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c1</text>
+<text x="716.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c2</text>
+<text x="749.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c3</text>
+<text x="782.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c4</text>
+<text x="815.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c5</text>
+<text x="848.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c6</text>
+<text x="881.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c7</text>
+<text x="914.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c8</text>
+<text x="947.0" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6e7681">c9</text>
+<text x="548" y="111.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9">lw   x5, 0(x6)</text>
+<rect x="668" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="701" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="734" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="767" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="800" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="833" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="866" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="899" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="932" y="92" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<g class="cell" style="animation-delay:0.00s"><rect x="668" y="92" width="30" height="30" rx="5" fill="#58a6ff" opacity="1"/><text x="683.0" y="111.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">IF</text></g>
+<g class="cell" style="animation-delay:0.55s"><rect x="701" y="92" width="30" height="30" rx="5" fill="#bc8cff" opacity="1"/><text x="716.0" y="111.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">ID</text></g>
+<g class="cell" style="animation-delay:1.10s"><rect x="734" y="92" width="30" height="30" rx="5" fill="#f0883e" opacity="1"/><text x="749.0" y="111.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">EX</text></g>
+<g class="cell" style="animation-delay:1.65s"><rect x="767" y="92" width="30" height="30" rx="5" fill="#39d0d8" opacity="1"/><text x="782.0" y="111.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0d1117">MEM</text></g>
+<g class="cell" style="animation-delay:2.20s"><rect x="800" y="92" width="30" height="30" rx="5" fill="#3fb950" opacity="1"/><text x="815.0" y="111.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">WB</text></g>
+<text x="548" y="144.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9">add  x7, x5, x8</text>
+<rect x="668" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="701" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="734" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="767" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="800" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="833" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="866" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="899" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="932" y="125" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<g class="cell" style="animation-delay:0.55s"><rect x="701" y="125" width="30" height="30" rx="5" fill="#58a6ff" opacity="1"/><text x="716.0" y="144.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">IF</text></g>
+<g class="cell" style="animation-delay:1.10s"><rect x="734" y="125" width="30" height="30" rx="5" fill="#bc8cff" opacity="1"/><text x="749.0" y="144.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">ID</text></g>
+<g class="cell" style="animation-delay:1.65s"><rect x="767" y="125" width="30" height="30" rx="5" fill="#3d1d20" opacity="1" stroke="#f85149" stroke-dasharray="3 2"/><text x="782.0" y="144.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#ff7b72">—</text></g>
+<g class="cell" style="animation-delay:2.20s"><rect x="800" y="125" width="30" height="30" rx="5" fill="#f0883e" opacity="1"/><text x="815.0" y="144.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">EX</text></g>
+<g class="cell" style="animation-delay:2.75s"><rect x="833" y="125" width="30" height="30" rx="5" fill="#39d0d8" opacity="1"/><text x="848.0" y="144.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0d1117">MEM</text></g>
+<g class="cell" style="animation-delay:3.30s"><rect x="866" y="125" width="30" height="30" rx="5" fill="#3fb950" opacity="1"/><text x="881.0" y="144.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">WB</text></g>
+<text x="548" y="177.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9">sub  x9, x7, x1</text>
+<rect x="668" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="701" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="734" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="767" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="800" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="833" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="866" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="899" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="932" y="158" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<g class="cell" style="animation-delay:1.10s"><rect x="734" y="158" width="30" height="30" rx="5" fill="#58a6ff" opacity="1"/><text x="749.0" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">IF</text></g>
+<g class="cell" style="animation-delay:1.65s"><rect x="767" y="158" width="30" height="30" rx="5" fill="#58a6ff" opacity="0.45"/><text x="782.0" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">IF</text></g>
+<g class="cell" style="animation-delay:2.20s"><rect x="800" y="158" width="30" height="30" rx="5" fill="#bc8cff" opacity="1"/><text x="815.0" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">ID</text></g>
+<g class="cell" style="animation-delay:2.75s"><rect x="833" y="158" width="30" height="30" rx="5" fill="#f0883e" opacity="1"/><text x="848.0" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">EX</text></g>
+<g class="cell" style="animation-delay:3.30s"><rect x="866" y="158" width="30" height="30" rx="5" fill="#39d0d8" opacity="1"/><text x="881.0" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0d1117">MEM</text></g>
+<g class="cell" style="animation-delay:3.85s"><rect x="899" y="158" width="30" height="30" rx="5" fill="#3fb950" opacity="1"/><text x="914.0" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">WB</text></g>
+<text x="548" y="210.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9">beq  x9, x0, L</text>
+<rect x="668" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="701" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="734" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="767" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="800" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="833" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="866" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="899" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<rect x="932" y="191" width="30" height="30" rx="5" fill="#21262d" opacity=".7"/>
+<g class="cell" style="animation-delay:2.20s"><rect x="800" y="191" width="30" height="30" rx="5" fill="#58a6ff" opacity="1"/><text x="815.0" y="210.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">IF</text></g>
+<g class="cell" style="animation-delay:2.75s"><rect x="833" y="191" width="30" height="30" rx="5" fill="#bc8cff" opacity="1"/><text x="848.0" y="210.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">ID</text></g>
+<g class="cell" style="animation-delay:3.30s"><rect x="866" y="191" width="30" height="30" rx="5" fill="#f0883e" opacity="1"/><text x="881.0" y="210.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">EX</text></g>
+<g class="cell" style="animation-delay:3.85s"><rect x="899" y="191" width="30" height="30" rx="5" fill="#39d0d8" opacity="1"/><text x="914.0" y="210.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0d1117">MEM</text></g>
+<g class="cell" style="animation-delay:4.40s"><rect x="932" y="191" width="30" height="30" rx="5" fill="#3fb950" opacity="1"/><text x="947.0" y="210.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0d1117">WB</text></g>
+<rect x="666" y="88" width="2" height="137" fill="#f0f6fc" opacity=".8"><animate attributeName="x" values="666;963;963" keyTimes="0;0.550;1" dur="9.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.8;0;0" keyTimes="0;0.550;0.583;1" dur="9.0s" repeatCount="indefinite"/></rect>
+<rect x="548" y="240" width="10" height="10" rx="2" fill="#58a6ff"/><text x="563" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">IF</text>
+<rect x="612" y="240" width="10" height="10" rx="2" fill="#bc8cff"/><text x="627" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">ID</text>
+<rect x="676" y="240" width="10" height="10" rx="2" fill="#f0883e"/><text x="691" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">EX</text>
+<rect x="740" y="240" width="10" height="10" rx="2" fill="#39d0d8"/><text x="755" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">MEM</text>
+<rect x="804" y="240" width="10" height="10" rx="2" fill="#3fb950"/><text x="819" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">WB</text>
+<rect x="868" y="240" width="10" height="10" rx="2" fill="#3d1d20" stroke="#f85149"/><text x="883" y="250" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">stall</text>
+</svg>
